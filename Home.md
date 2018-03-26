@@ -1,5 +1,5 @@
 # Welcome to the url-shortner wiki!
-This document explains fundamentals behind this and how to use the url-shortner service.
+This document explains fundamentals behind this and how to use the url-shortner service. Details regarding the same is provided in the README.MD file.
 
 # Roadmap
 1. Provide time-based URL shortening service
